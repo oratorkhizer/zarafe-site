@@ -20,9 +20,10 @@
 <meta name="theme-color" content="#0f3d2e">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/cormorantgaramond-normal-latin-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope-normal-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/cormorantgaramond-italic-latin-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/zf.css?v=1">
 <link rel="stylesheet" href="/assets/site.css?v=p4">
 <link rel="stylesheet" href="/assets/zc.css?v=4">
 <link rel="preload" as="image" href="/assets/zc/handi-1200.webp" media="(min-width:761px)">
@@ -74,7 +75,7 @@
     <figure class="zc-frame">
       <picture>
         <source media="(max-width:760px)" srcset="/assets/zc/handi-720.webp">
-        <img src="/assets/zc/handi-1200.webp" width="1200" height="900" alt="A steel handi of mutton biryani seen from above, with small side bowls">
+        <img src="/assets/zc/handi-1200.webp" width="1200" height="900" fetchpriority="high" alt="A steel handi of mutton biryani seen from above, with small side bowls">
       </picture>
     </figure>
     <div class="zc-dish" aria-hidden="true">
@@ -114,7 +115,7 @@
       </ul>
     </div>
     <figure class="hero-fig">
-      <img src="/assets/real/kitchen-2025.jpg" width="934" height="720" alt="Zarafé chef team in blue uniforms cooking dum biryani in a large deg for the expo dinner, 2025" fetchpriority="high">
+      <img src="/assets/real/kitchen-2025.webp" srcset="/assets/real/kitchen-2025-800.webp 800w, /assets/real/kitchen-2025.webp 935w" sizes="(max-width:900px) 100vw, 50vw" width="934" height="720" alt="Zarafé chef team in blue uniforms cooking dum biryani in a large deg for the expo dinner, 2025" loading="lazy" decoding="async">
       <figcaption><span class="dot"></span>Fresh dum biryani for 1,000 guests, Caspian Diabesity Expo 2025</figcaption>
     </figure>
   </div>
@@ -163,8 +164,8 @@
       </ol>
     </div>
     <div class="why-imgs">
-      <img src="/assets/real/dinner-2025-b.jpg" width="1280" height="720" alt="Guests at a round table with plates of biryani at the expo dinner, 2025" loading="lazy">
-      <img src="/assets/real/lunch-2024-b.jpg" width="1280" height="720" alt="Lunch service under striped canopies at the 2024 expo" loading="lazy">
+      <img src="/assets/real/dinner-2025-b.webp" srcset="/assets/real/dinner-2025-b-800.webp 800w, /assets/real/dinner-2025-b.webp 1280w" sizes="(max-width:900px) 100vw, 50vw" width="1280" height="720" alt="Guests at a round table with plates of biryani at the expo dinner, 2025" loading="lazy">
+      <img src="/assets/real/lunch-2024-b.webp" srcset="/assets/real/lunch-2024-b-800.webp 800w, /assets/real/lunch-2024-b.webp 1280w" sizes="(max-width:900px) 100vw, 50vw" width="1280" height="720" alt="Lunch service under striped canopies at the 2024 expo" loading="lazy">
     </div>
   </div>
 </section>
@@ -176,9 +177,9 @@
       <a class="link-arrow" href="/events">All events</a>
     </div>
     <div class="strip">
-      <figure><img src="/assets/real/service-2025.jpg" width="1200" height="900" alt="Zarafé server in blue uniform bringing a platter of dum biryani to a guest table" loading="lazy"><figcaption>Table service, dinner for 1,000 · Expo 2025, Banjara Function Hall</figcaption></figure>
-            <figure><img src="/assets/real/lunch-2024-a.jpg" width="1280" height="720" alt="Lunch counter with guests being served at the 2024 expo" loading="lazy"><figcaption>Lunch counters · Expo 2024, Shah Function Plaza</figcaption></figure>
-      <figure><img src="/assets/real/chai-2024.jpg" width="1280" height="720" alt="Brass-fronted chai and snack counter at the 2024 expo" loading="lazy"><figcaption>Chai and snack counter · Expo 2024</figcaption></figure>
+      <figure><img src="/assets/real/service-2025.webp" srcset="/assets/real/service-2025-800.webp 800w, /assets/real/service-2025.webp 1200w" sizes="(max-width:900px) 100vw, 50vw" width="1200" height="900" alt="Zarafé server in blue uniform bringing a platter of dum biryani to a guest table" loading="lazy"><figcaption>Table service, dinner for 1,000 · Expo 2025, Banjara Function Hall</figcaption></figure>
+            <figure><img src="/assets/real/lunch-2024-a.webp" srcset="/assets/real/lunch-2024-a-800.webp 800w, /assets/real/lunch-2024-a.webp 1280w" sizes="(max-width:900px) 100vw, 50vw" width="1280" height="720" alt="Lunch counter with guests being served at the 2024 expo" loading="lazy"><figcaption>Lunch counters · Expo 2024, Shah Function Plaza</figcaption></figure>
+      <figure><img src="/assets/real/chai-2024.webp" srcset="/assets/real/chai-2024-800.webp 800w, /assets/real/chai-2024.webp 1280w" sizes="(max-width:900px) 100vw, 50vw" width="1280" height="720" alt="Brass-fronted chai and snack counter at the 2024 expo" loading="lazy"><figcaption>Chai and snack counter · Expo 2024</figcaption></figure>
     </div>
   </div>
 </section>
@@ -205,10 +206,10 @@
       <a class="btn btn-o" href="/menus">See all menus</a>
     </div>
     <div class="menu-cards">
-      <a class="mcard" href="/menus#breakfast"><img src="https://images.unsplash.com/photo-1741376509680-9517d487689f?auto=format&fit=crop&w=700&q=80" alt="South Indian breakfast plate" width="700" height="466"><span>Breakfast symposium</span></a>
-      <a class="mcard" href="/menus#lunch"><img src="https://images.unsplash.com/photo-1589778655375-3e622a9fc91c?auto=format&fit=crop&w=700&q=80" alt="Indian thali with curries, rice and bread" width="700" height="466"><span>Working lunch</span></a>
-      <a class="mcard" href="/menus#break"><img src="https://images.unsplash.com/photo-1604992713105-46604174ab0a?auto=format&fit=crop&w=700&q=80" alt="Coffee break spread" width="700" height="466"><span>Tea and coffee break</span></a>
-      <a class="mcard" href="/menus#dinner"><img src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=700&q=80" alt="Buffet counter with silver chafing dishes" width="700" height="466"><span>Conference dinner</span></a>
+      <a class="mcard" href="/menus#breakfast"><img src="https://images.unsplash.com/photo-1741376509680-9517d487689f?auto=format&fit=crop&w=700&q=80" alt="South Indian breakfast plate" width="700" height="466" loading="lazy" decoding="async"><span>Breakfast symposium</span></a>
+      <a class="mcard" href="/menus#lunch"><img src="https://images.unsplash.com/photo-1589778655375-3e622a9fc91c?auto=format&fit=crop&w=700&q=80" alt="Indian thali with curries, rice and bread" width="700" height="466" loading="lazy" decoding="async"><span>Working lunch</span></a>
+      <a class="mcard" href="/menus#break"><img src="https://images.unsplash.com/photo-1604992713105-46604174ab0a?auto=format&fit=crop&w=700&q=80" alt="Coffee break spread" width="700" height="466" loading="lazy" decoding="async"><span>Tea and coffee break</span></a>
+      <a class="mcard" href="/menus#dinner"><img src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=700&q=80" alt="Buffet counter with silver chafing dishes" width="700" height="466" loading="lazy" decoding="async"><span>Conference dinner</span></a>
     </div>
   </div>
 </section>
@@ -273,7 +274,7 @@
 <script src="/assets/sig-track.js?v=3" defer></script>
 <script src="/assets/zc.js?v=5" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
-<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","z7zjgnfm4e");</script>
+<script>/* Clarity loads after the page is ready (first touch, scroll or key, or 4s after load) so it does not slow the first paint */(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};var done=0;function go(){if(done)return;done=1;t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);}["pointerdown","keydown","touchstart","scroll"].forEach(function(e){c.addEventListener(e,go,{once:true,passive:true});});c.addEventListener("load",function(){setTimeout(go,4000);});})(window,document,"clarity","script","z7zjgnfm4e");</script>
 <script src=https://www.caspianhealthcare.in/forms-capture.js defer></script>
 </body>
 </html>
