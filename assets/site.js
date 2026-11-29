@@ -52,7 +52,18 @@
     (guard ? guard.token() : Promise.resolve(''))
       .then(function (token) {
         data.turnstile = token;
-        return fetch('https://xhcpbdhdasajtlfevkko.supabase.co/functions/v1/enquiry' /* through this site: some networks block supabase.co (vercel.json /sbx rewrite) */, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+        /* Direct first; if supabase.co is blocked (fails within 8 s) the same enquiry goes through this
+           site's /sbx rewrite (vercel.json). Each try gives up after 20 s so "Sending..." never hangs. */
+        var body = JSON.stringify(data), t0 = Date.now();
+        var send = function (u) {
+          var o = { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: body };
+          if (window.AbortController) { var ac = new AbortController(); setTimeout(function () { ac.abort(); }, 20000); o.signal = ac.signal; }
+          return fetch(u + '/functions/v1/enquiry', o);
+        };
+        return send('https://xhcpbdhdasajtlfevkko.supabase.co').catch(function (e) {
+          if (e && e.name !== 'AbortError' && Date.now() - t0 < 8000) return send('/sbx/xhcpbdhdasajtlfevkko');
+          throw new Error('network problem');
+        });
       })
       .then(function (r) { if (guard) guard.reset(); return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (res) {
