@@ -1,15 +1,21 @@
 # Zarafé Hospitality
-> Catering for medical events in Hyderabad, India: CME programmes, medical conferences, pharma and device company meetings, health expos and hospital functions. 
 
-- Phone and WhatsApp: +91 88010 91203
-- Email: hello@zarafehospitality.com
-- Track record: official caterer of the Caspian Diabesity Expo (diabesityexpo.com) 2024 and 2025 (about 1,000 plates per sitting in 2025); CME programmes across Hyderabad
-- Every menu includes a marked diabetic-friendly plate; vegetarian, Jain, eggless, low-sodium options on request; all non-vegetarian dishes are halal
-- Quote within 24 hours; free tasting for confirmed events of 200+ guests; final headcount 48 hours before the event
+> Catering for medical events in Hyderabad, India: CME programmes, medical conferences, pharma and device company meetings, health expos and screening camps, and hospital functions. Medical events only.
+
+- Contact: Abdur Raheem, phone and WhatsApp +91 88010 91203, email hello@zarafehospitality.com
+- Office hours: Monday to Saturday, 9:00–19:00; Sunday by appointment; events are served on any day
+- Areas served: Hyderabad and Secunderabad
+- Track record: official caterer of the Caspian Diabesity Expo (https://diabesityexpo.com) in 2024 and 2025, about 1,000 guests a sitting; CME programmes across Hyderabad
+- Every menu includes a marked diabetic-friendly plate; vegetarian, Jain, eggless and low-sodium options on request; all non-vegetarian dishes are halal
+- Quote within 24 hours; free tasting for confirmed events of 200 guests or more; final headcount due 48 hours before the event
 
 ## Pages
-- /services: what we cater
-- /menus: breakfast symposium, working lunch, tea break, high tea, conference dinner, diabetic-friendly plate
-- /events: photographs from real events
-- /faq: notice, staff, dietary needs, tastings, cancellation
-- /contact: enquiry form
+- [Home: CME and medical conference catering in Hyderabad](https://zarafehospitality.com/)
+- [Services: CMEs, conferences, pharma meetings, health expos, hospital functions](https://zarafehospitality.com/services)
+- [Menus: breakfast symposium, working lunch, tea break, high tea, conference dinner](https://zarafehospitality.com/menus)
+- [Events: photographs from real events](https://zarafehospitality.com/events)
+- [About: how we cook and what we stand for](https://zarafehospitality.com/about)
+- [FAQ: notice, staff, dietary needs, tastings, headcount, cancellation](https://zarafehospitality.com/faq)
+- [Contact: enquiry form for a quote](https://zarafehospitality.com/contact)
+- [Terms of service](https://zarafehospitality.com/terms)
+- [Privacy note](https://zarafehospitality.com/privacy)
