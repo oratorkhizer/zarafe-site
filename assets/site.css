@@ -1,8 +1,8 @@
 :root{
   --green:#4a2c23; --green-d:#341e17; --green-l:#e6efe9;
-  --ivory:#f6f1e8; --paper:#fffdf9; --brass:#d8a48f; --brass-d:#a97b69; --brass-l:#f1e6d2;
+  --ivory:#f6f1e8; --paper:#fffdf9; --brass:#d8a48f; --brass-d:#8a5a47; --brass-l:#f1e6d2;
   --ink:#16211c; --muted:#5c6b63; --line:#e3ddd1;
-  --wa:#128c4a;
+  --wa:#0f7a41;
   --ff-d:"Cormorant Garamond",Georgia,"Times New Roman",serif;
   --ff-b:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --r:14px; --r-s:8px; --sh:0 10px 30px rgba(74,44,35,.10); --sh-s:0 2px 8px rgba(74,44,35,.08);
